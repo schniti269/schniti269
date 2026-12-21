@@ -6,7 +6,7 @@ Machine Learning Engineer at Surventis (continuing 4+ years of industrial ML wor
 
 ### Pinned Systems & Projects
 - **[Skinvestor](https://skinvestor.trade/collections/the-chroma-3-collection)** ([Quant Lab](https://skinvestor.trade/lab)): Live market analytics platform for Counter-Strike 2 digital assets, built on a 60.3M-row historical price pipeline with portfolio MPT optimization and trade-up EV modeling.
-- **[shadowgraph](https://github.com/schniti269/shadowgraph)**: Persistent AST-anchored semantic knowledge graph (TypeScript + Python FastMCP + SQLite) for long-running AI coding agents.
+- **[shadowgraph](https://github.com/schniti269/shadowgraph)** ([VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=schniti269.shadowgraph)): Persistent AST-anchored semantic knowledge graph (TypeScript + Python FastMCP + SQLite) for long-running AI coding agents.
 - **[ficsit-ops](https://github.com/schniti269/ficsit-ops)**: Zero-dependency Go 1.24 binary `.sav` parser and live factory logistics telemetry server (~9 MB RSS in LXC).
 - **[skinvestor-quant-notebooks](https://github.com/schniti269/skinvestor-quant-notebooks)**: DuckDB/Parquet quantitative backtesting and MPT Sharpe optimization notebooks for the Skinvestor dataset.
 - **[satisfactory-lp-optimizer](https://github.com/schniti269/satisfactory-lp-optimizer)**: Containerized production-chain optimizer with web UI and Proxmox deployment scripts.
