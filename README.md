@@ -1,4 +1,4 @@
-# Ian Schnitzke
+# Ian
 
 **Applied AI & Machine Learning Engineer** | Scientific Computing · Lab & Process Automation · On-Prem AI Systems
 
